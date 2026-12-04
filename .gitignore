@@ -12,13 +12,22 @@ dist
 dist-ssr
 *.local
 
-# Editor directories and files
+# Editor & OS files
 .vscode/*
 !.vscode/extensions.json
 .idea
+.DS_Store
+temp.html
+
+# Python & Databases
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.db
+.env
+
 # Media files
 *.mp4
 *.mov
-
-
 !public/videos/*.mp4
